@@ -56,6 +56,7 @@ export function Header() {
     href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
+    <>
     <motion.header
       initial={reduceMotion ? undefined : { y: -24, opacity: 0 }}
       animate={reduceMotion ? undefined : { y: 0, opacity: 1 }}
@@ -66,7 +67,7 @@ export function Header() {
           : ""
       }`}
     >
-      <div className="mx-auto flex h-full max-w-[1280px] items-center justify-between px-5 py-5 sm:px-6 lg:px-0 lg:py-[26px]">
+      <div className="mx-auto flex h-full max-w-[1280px] items-center justify-between px-5 py-5 sm:px-[30px] min-[1340px]:px-0 lg:py-[26px]">
         <Link
           href="/"
           aria-label="DHETech Nigeria Limited home"
@@ -126,6 +127,7 @@ export function Header() {
           />
         </button>
       </div>
+    </motion.header>
 
       <AnimatePresence>
         {open ? (
@@ -172,6 +174,6 @@ export function Header() {
           </motion.div>
         ) : null}
       </AnimatePresence>
-    </motion.header>
+    </>
   );
 }

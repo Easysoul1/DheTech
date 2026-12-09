@@ -9,7 +9,7 @@ export function Outcomes() {
       aria-labelledby="outcomes-heading"
       className="bg-soft py-14 sm:py-16 lg:py-[60px]"
     >
-      <div className="mx-auto grid w-full max-w-[1280px] items-start gap-10 px-5 sm:px-6 lg:grid-cols-[minmax(0,612px)_minmax(0,1fr)] lg:gap-[60px] lg:px-0">
+      <div className="mx-auto grid w-full max-w-[1280px] items-start gap-10 px-5 sm:px-[30px] lg:grid-cols-[minmax(0,612px)_minmax(0,1fr)] lg:gap-[60px] min-[1340px]:px-0">
         <Reveal>
           <div className="relative aspect-[612/548] overflow-hidden rounded-card bg-soft">
             <Image

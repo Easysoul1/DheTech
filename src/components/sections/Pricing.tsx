@@ -10,7 +10,7 @@ export function Pricing() {
       aria-labelledby="pricing-heading"
       className="bg-soft pb-14 pt-14 sm:pb-16 sm:pt-16 lg:pb-[60px] lg:pt-[120px]"
     >
-      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-6 lg:px-0">
+      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-[30px] min-[1340px]:px-0">
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-12">
           <Reveal>
             <h2 id="pricing-heading" className="display-2 max-w-[640px] text-ink">

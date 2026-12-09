@@ -11,7 +11,7 @@ export function Features() {
       aria-labelledby="features-heading"
       className="bg-soft pb-16 pt-14 sm:pb-20 sm:pt-16 lg:pb-[120px] lg:pt-[60px]"
     >
-      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-6 lg:px-0">
+      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-[30px] min-[1340px]:px-0">
         <Reveal className="mx-auto max-w-[720px] text-center">
           <h2 id="features-heading" className="display-2 text-ink">
             Business Technology Solutions and Digital Services

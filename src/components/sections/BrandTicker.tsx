@@ -35,7 +35,7 @@ function LogoRow({ hidden = false }: { hidden?: boolean }) {
 export function BrandTicker() {
   return (
     <section aria-labelledby="brand-heading" className="bg-white pb-10 pt-14 sm:pb-14 lg:pb-[60px] lg:pt-[120px]">
-      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-6 lg:px-0">
+      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-[30px] min-[1340px]:px-0">
         <Reveal>
           <p
             id="brand-heading"

@@ -19,7 +19,7 @@ const socialIcons = {
 export function Footer() {
   return (
     <footer className="bg-ink text-white">
-      <div className="mx-auto w-full max-w-[1280px] px-5 pb-10 pt-16 sm:px-6 lg:px-0 lg:pb-10 lg:pt-20">
+      <div className="mx-auto w-full max-w-[1280px] px-5 pb-10 pt-16 sm:px-[30px] min-[1340px]:px-0 lg:pb-10 lg:pt-20">
         <div className="flex flex-col gap-12 lg:flex-row lg:items-start lg:justify-between lg:gap-10">
           <div className="max-w-[430px]">
             <Link

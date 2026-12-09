@@ -14,7 +14,7 @@ export function Testimonials() {
         className="pointer-events-none absolute inset-0 opacity-[0.06] [background-image:url('/images/grid-testimonials.png')] [background-position:center] [background-size:cover]"
       />
 
-      <div className="relative mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-6 lg:grid-cols-[minmax(0,490px)_minmax(0,1fr)] lg:gap-8 lg:px-0">
+      <div className="relative mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-[30px] lg:grid-cols-[minmax(0,490px)_minmax(0,1fr)] lg:gap-8 min-[1340px]:px-0">
         <Reveal className="flex flex-col">
           <h2 id="testimonials-heading" className="display-2 max-w-[460px] text-ink">
             Our Vision and Mission

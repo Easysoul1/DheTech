@@ -44,7 +44,7 @@ export function Portfolio() {
       aria-labelledby="portfolio-heading"
       className="bg-soft py-14 sm:py-16 lg:py-[60px]"
     >
-      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-6 lg:px-0">
+      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-[30px] min-[1340px]:px-0">
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-12">
           <Reveal>
             <h2

@@ -65,7 +65,7 @@ export default function ContactPage() {
           <div className="absolute -right-24 top-10 size-[420px] rounded-full bg-green/10 blur-[120px]" />
         </div>
 
-        <div className="relative mx-auto grid w-full max-w-[1280px] items-end gap-10 px-5 sm:px-6 lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16 lg:px-0">
+        <div className="relative mx-auto grid w-full max-w-[1280px] items-end gap-10 px-5 sm:px-[30px] lg:grid-cols-[minmax(0,1fr)_420px] lg:gap-16 min-[1340px]:px-0">
           <Reveal>
             <p className="inline-flex items-center gap-2 rounded-pill border border-line bg-white/70 px-4 py-2 text-[14px] font-medium text-ink backdrop-blur-sm">
               <span className="size-2 rounded-full bg-green" aria-hidden="true" />
@@ -96,7 +96,7 @@ export default function ContactPage() {
       </section>
 
       <section aria-labelledby="contact-form-heading" className="bg-soft pb-16 pt-8 sm:pb-20 lg:pb-24">
-        <div className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-6 lg:grid-cols-[380px_minmax(0,1fr)] lg:gap-16 lg:px-0">
+        <div className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-[30px] lg:grid-cols-[380px_minmax(0,1fr)] lg:gap-16 min-[1340px]:px-0">
           <Reveal>
             <h2
               id="contact-form-heading"

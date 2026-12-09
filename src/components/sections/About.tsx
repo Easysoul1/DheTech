@@ -17,7 +17,7 @@ export function About() {
       aria-labelledby="about-heading"
       className="bg-soft py-12 sm:py-16 lg:py-[60px]"
     >
-      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-6 lg:px-0">
+      <div className="mx-auto w-full max-w-[1280px] px-5 sm:px-[30px] min-[1340px]:px-0">
         <div className="grid items-start gap-12 lg:grid-cols-[minmax(0,1fr)_530px] lg:gap-24">
           <Reveal className="max-w-[500px]">
             <h2 id="about-heading" className="display-2 text-ink">

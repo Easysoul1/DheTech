@@ -17,7 +17,7 @@ export function Faq() {
       aria-labelledby="faq-heading"
       className="bg-soft py-14 sm:py-16 lg:py-[60px]"
     >
-      <div className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-6 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-10 lg:px-0">
+      <div className="mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-[30px] lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-10 min-[1340px]:px-0">
         <Reveal className="flex flex-col">
           <h2 id="faq-heading" className="display-2 max-w-[420px] text-ink">
             Frequently Asked Questions

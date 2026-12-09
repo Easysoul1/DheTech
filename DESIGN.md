@@ -168,9 +168,12 @@ components. The only sanctioned raw values are the ones already in `globals.css`
 ## 6. Layout & spacing
 
 - **Canvas:** 1380px max page width. **Content shell:** `max-width: 1280px`,
-  centered. Side padding **30px** (`px-5 sm:px-6 lg:px-0` on the container, or
-  the `.shell` helper class in `globals.css` — both encode the same 30px gutter;
-  prefer matching the neighbouring section's approach).
+  centered. Side padding **30px** on the container: `px-5 sm:px-[30px]
+  min-[1340px]:px-0` (or the `.shell` helper in `globals.css`, same encoding).
+  ⚠️ Never zero the padding at `lg` (1024px): the container is still fluid
+  until the viewport reaches 1280px+, so `lg:px-0` leaves content flush
+  against the screen edges between 1024–1339px. Padding is released only at
+  ≥1340px, where the centered container's own margins guarantee the ≥30px gutter.
 - **Section padding pattern:** `py-14 sm:py-16 lg:py-[60px]` for standard
   sections (60px vertical rhythm on desktop). Hero/CTA/Testimonials have their
   own larger top padding as already defined in their components — copy the
@@ -258,6 +261,11 @@ components. The only sanctioned raw values are the ones already in `globals.css`
   closes on link click, Escape key, and manages focus. The menu-close-on-navigate
   pattern is click handlers on links — **never** `useEffect` + `setState` on
   pathname (it fails the `react-hooks/set-state-in-effect` lint rule).
+  ⚠️ The mobile panel **must render outside the `<header>` element** (as a
+  fragment sibling): once scrolled, the header carries `backdrop-blur-md`, and
+  `backdrop-filter` makes an ancestor the containing block for `fixed`
+  descendants — a panel nested inside would collapse into the header's box
+  after any scroll (only the first link would peek out).
 - Hover states: color shifts + tiny translate (`hover:-translate-y-1`) on cards,
   arrow rotation on buttons. Transitions 300ms (color) / 500ms (cards).
 - Smooth anchor scrolling is global (`scroll-behavior: smooth`).

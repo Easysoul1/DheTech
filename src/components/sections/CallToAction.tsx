@@ -5,7 +5,7 @@ import { Reveal } from "@/components/ui/Reveal";
 export function CallToAction() {
   return (
     <section aria-labelledby="cta-heading" className="bg-white">
-      <div className="mx-auto w-full max-w-[1280px] px-5 pb-14 pt-10 sm:px-6 sm:pb-16 lg:px-0 lg:pb-[60px] lg:pt-[60px]">
+      <div className="mx-auto w-full max-w-[1280px] px-5 pb-14 pt-10 sm:px-[30px] sm:pb-16 min-[1340px]:px-0 lg:pb-[60px] lg:pt-[60px]">
         <Reveal>
           <div className="grid overflow-hidden rounded-[24px] bg-mist lg:grid-cols-[minmax(0,438px)_minmax(0,1fr)]">
             <div className="relative min-h-[300px] overflow-hidden bg-green sm:min-h-[380px] lg:min-h-[490px]">

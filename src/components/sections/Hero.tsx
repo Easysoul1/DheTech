@@ -27,7 +27,7 @@ export function Hero() {
         className="pointer-events-none absolute top-[120px] right-[50%] translate-x-[20%] size-[480px] rounded-full bg-green/10 blur-[120px]"
       />
 
-      <div className="relative mx-auto grid w-full max-w-[1280px] items-start gap-14 px-5 sm:px-6 lg:grid-cols-[minmax(0,1fr)_620px] lg:gap-12 lg:px-0">
+      <div className="relative mx-auto grid w-full max-w-[1280px] items-start gap-14 px-5 sm:px-[30px] lg:grid-cols-[minmax(0,1fr)_620px] lg:gap-12 min-[1340px]:px-0">
         <div className="flex flex-col">
           <Reveal>
             <h1 id="hero-heading" className="display-1 max-w-[600px] text-ink">
