@@ -330,13 +330,25 @@ Rules:
 - British spelling in all copy (programmes, organisation, customised).
 
 ### Forms (`ContactForm.tsx`)
-- React Hook Form + Zod schema; fields: full name, email, topic (select from
-  `contactTopics`), message, consent checkbox. Errors render under fields.
-- **No backend.** Submit hands off via `window.location.assign(mailto:…)` to
-  `info@dhetech.com.ng` with the message prefilled, and the UI says so.
-  (Lint forbids `window.open` patterns here — use `location.assign`.)
-- To wire a real endpoint later: replace only the submit handler; keep the
-  schema, fields, and labels.
+- React Hook Form + Zod schema; fields: full name, email, phone, topic (select
+  from `contactTopics`), program (select from the 9 `programs` titles in
+  `content.ts`), message, consent checkbox. Errors render under fields.
+  Field keys double as the submitted `name` attributes
+  (`full_name`, `email`, `phone`, `topic`, `program`, `message`) — keep them.
+- **Web3Forms** (no own backend): the `<form>` posts natively to
+  `https://api.web3forms.com/submit` with hidden `access_key` + `subject`
+  inputs. RHF validates first, then the handler calls the captured form's
+  native `submit()` — don't change this to a fetch/`preventDefault` flow,
+  don't rename fields away from the `name` attributes Web3Forms expects, and
+  never read `event.currentTarget` inside the RHF callback: RHF awaits
+  validation first, by which time React has cleared `currentTarget`, so
+  `event.currentTarget.submit()` silently no-ops (valid forms would appear
+  to "send" but nothing is posted). Capture `const form =
+  event.currentTarget` synchronously in the JSX handler, then
+  `handleSubmit(() => form.submit())(event)`.
+  The real `access_key` is set in `ContactForm.tsx` (it is public by design —
+  Web3Forms keys are meant to live in frontend HTML; rotate it anytime from
+  the web3forms.com dashboard). There is no other secret/config to wire up.
 
 ---
 
@@ -437,7 +449,7 @@ Rules:
 | Item | Status / guidance |
 |---|---|
 | Hero grid background | CSS recreation (lines + glows); original transparent artwork isn't usable as-is |
-| Contact form | No backend — mailto handoff to `info@dhetech.com.ng`; UI states this |
+| Contact form | Web3Forms access key is configured in `ContactForm.tsx` (test key — rotate it in the web3forms.com dashboard before relying on it long-term) |
 | Domain | `metadataBase` assumes `https://www.dhetech.com.ng` — confirm when DNS is live |
 | Social links | Point to platform homepages until real profile URLs are supplied (edit `socialLinks` in `content.ts`) |
 | `public/logos/` (legacy files) | The eductix/logoipsum files are unused leftovers — safe to delete; the `dhetech-*` files in the same folder are live and must stay |

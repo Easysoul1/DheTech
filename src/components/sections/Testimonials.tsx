@@ -11,7 +11,7 @@ export function Testimonials() {
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 opacity-[0.06] [background-image:url('/images/grid-testimonials.png')] [background-position:center] [background-size:cover]"
+        className="pointer-events-none absolute inset-0 opacity-[0.06] bg-testimonials-grid"
       />
 
       <div className="relative mx-auto grid w-full max-w-[1280px] gap-10 px-5 sm:px-[30px] lg:grid-cols-[minmax(0,490px)_minmax(0,1fr)] lg:gap-8 min-[1340px]:px-0">

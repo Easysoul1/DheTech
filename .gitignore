@@ -20,6 +20,11 @@
 # production
 /build
 
+# QA artifacts (screenshots, dumps, build logs) — also keeps Tailwind's
+# automatic scanner from generating classes out of old saved HTML
+/.shot/
+/.ref/
+
 # misc
 .DS_Store
 *.pem

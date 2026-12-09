@@ -170,6 +170,25 @@ svg {
   }
 }
 
+/* ---------- Decorative backgrounds ---------- */
+
+/* Chevron for select dropdowns (contact form topic / program selects).
+   Plain CSS on purpose: Tailwind arbitrary bg-[url('…')] values break clean
+   Turbopack builds (quotes get entity-escaped in generated CSS). */
+.select-chevron {
+  background-image: url("/icons/chevron-down.svg");
+  background-size: 16px 16px;
+  background-position: right 1rem center;
+  background-repeat: no-repeat;
+}
+
+/* Faint grid artwork behind the Vision/Mission carousel card */
+.bg-testimonials-grid {
+  background-image: url("/images/grid-testimonials.png");
+  background-position: center;
+  background-size: cover;
+}
+
 /* ---------- Cards ---------- */
 
 .card-surface {
