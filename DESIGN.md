@@ -59,12 +59,15 @@ npx tsc --noEmit     # typecheck (there is no tsc script)
 ```
 src/
   app/
-    layout.tsx          Root layout: fonts, metadata, Header/Footer shell, skip link
+    layout.tsx          Root layout: fonts, metadata, JSON-LD, Header/Footer shell, skip link
     globals.css         ALL design tokens + base styles + type/motion helpers
     page.tsx            Home composition — section order lives here (§9)
     contact/page.tsx    /contact route (metadata + layout)
+    favicon.ico / icon.png / apple-icon.png   Company-mark icons (§12)
+    manifest.ts / robots.ts / sitemap.ts      PWA manifest + crawler files (§12)
   lib/
     content.ts          SINGLE SOURCE OF TRUTH for all site copy/data (§10)
+    site.ts             SITE_URL / SITE_NAME / SITE_DESCRIPTION constants (§12)
   components/
     layout/             Header.tsx, Footer.tsx
     sections/           One component per Home section + accordion/carousel helpers
@@ -86,7 +89,10 @@ public/
 
 - **Company:** Digital Hosting Engineering (DHETech Nigeria Limited)
 - **Primary tagline:** `Building Skills. Engineering Solutions. Creating Opportunities`
-  — used as the Hero H1, footer strapline, and SEO title.
+  — used as the Hero H1 and footer strapline. The SEO title is the shortened
+  `DHETech Nigeria Limited | Building Skills. Engineering Solutions.` so it
+  fits Google's ~580px title width without truncating (full tagline stays in
+  the H1, footer, and OG image).
 - **Alternate tagline:** `DHETech Nigeria Limited — Building Skills, Engineering Solutions, and Empowering the Digital Future.`
   — used in the CTA heading and footer copyright line.
 - **Logo:** the supplied "D" mark + DheTech lockup (`public/logos/dhetech_ink.png`),
@@ -210,14 +216,18 @@ components. The only sanctioned raw values are the ones already in `globals.css`
   `dhetech-logo-light.png`, `dhetech-mark.png`, source `dhetech_ink.png`) **and**
   legacy template logos (eductix, logoipsum…). Use only the `dhetech-*` files;
   the legacy ones are unused leftovers — never reference them.
-- **Favicon/navicon:** `public/favicon.png` (512px) + `apple-touch-icon.png` (180px) —
-  the white "D" mark on an ink rounded square, wired in `layout.tsx` metadata `icons`.
-  Regenerate from the mark with `.shot/make-logo.py`; don't substitute the text monogram.
+- **Favicon/navicon:** file conventions own icons (see §12) — `src/app/favicon.ico`
+  (16/32/48), `src/app/icon.png` (512 master), `src/app/apple-icon.png` (180
+  full-bleed); `public/favicon.png` (512) + `public/apple-touch-icon.png` (180) +
+  `public/icon-192.png`/`icon-512.png` stay in sync as direct URLs. All derive
+  from the white "D" mark on ink. Regenerate everything with
+  `python3 .shot/make-icons.py`; don't substitute the text monogram.
 - The hero grid background is a **CSS recreation** (vertical lines + green glows
   in `Hero.tsx`) because the original artwork is transparent line art. If you
   touch the hero background, keep the glow colors on-token (`green`/`#0e883d`,
   mist tints) and don't add heavy shadows.
-- OG/social image: `/images/hero-main.png` (defined in `layout.tsx` metadata).
+- OG/social image: `/images/og-image.jpg` (1200×630 branded logo image,
+  defined in `layout.tsx` metadata; regenerate with `.shot/make-icons.py`).
 
 ---
 
@@ -377,14 +387,27 @@ Rules:
 
 ## 12. SEO & metadata
 
-- Defaults live in `src/app/layout.tsx`: `metadataBase`
-  (`https://www.dhetech.com.ng`), title template `"%s | DHETech"`, description,
-  keywords, OpenGraph + Twitter cards (image `/images/hero-main.png`), favicon
-  `/favicon.png` + `apple-touch-icon.png`, viewport `themeColor #ffffff`.
+- Defaults live in `src/app/layout.tsx` (`metadataBase` from `lib/site.ts`
+  `SITE_URL`, title template `"%s | DHETech"`, description, keywords, authors,
+  canonical `/`, robots directives, OpenGraph + Twitter cards with image
+  `/images/og-image.jpg` 1200×630 incl. `og:url`/`locale en_NG`/`image:alt`;
+  viewport `themeColor #003B2D`). Per-route pages (e.g. `/contact`) declare
+  their own canonical + full OpenGraph/Twitter block.
+- **Icons via file conventions** (`src/app/favicon.ico`, `icon.png`,
+  `apple-icon.png`) — do not re-add `metadata.icons`; conventions emit the
+  `<link>` tags and make `/favicon.ico` serve the company mark (the template's
+  stale Next.js `favicon.ico` previously shadowed the correct PNG). Regenerate
+  with `python3 .shot/make-icons.py`.
+- `src/app/manifest.ts` (192/512 icons), `robots.ts`, and `sitemap.ts`
+  (prerendered via `use cache`) serve `/manifest.webmanifest`, `/robots.txt`,
+  `/sitemap.xml`. Site name/URL/description constants live in `src/lib/site.ts`.
+  `layout.tsx` emits Organization + WebSite JSON-LD (logo
+  `/favicon.png`, email `info@dhetech.com.ng`; `sameAs` omitted until real
+  social profile URLs replace the placeholders in `content.ts`).
 - Per-route pages export their own `metadata` (see `contact/page.tsx`) and rely
   on the template — page titles are short (`Contact | DHETech` via template).
-- Keep the primary tagline in the default title. Update keywords when the
-  offering changes; don't keyword-stuff.
+- Keep the shortened default title from §3 (full tagline lives in the H1).
+  Update keywords when the offering changes; don't keyword-stuff.
 - **Client components:** any file using hooks/Motion state/"use client" must
   have `"use client";` as its **first line** (the linter/Next require it and
   the Header depends on this ordering).

@@ -14,10 +14,38 @@ import { ContactForm } from "@/components/contact/ContactForm";
 import { Reveal } from "@/components/ui/Reveal";
 import { socialLinks } from "@/lib/content";
 
+const contactDescription =
+  "Contact DHETech Nigeria Limited about training programmes, SIWES industrial training, business digital solutions, or partnerships. We reply to every message within one business day.";
+
 export const metadata: Metadata = {
   title: "Contact Us",
-  description:
-    "Contact DHETech Nigeria Limited about training programmes, SIWES industrial training, business digital solutions, or partnerships. We reply to every message within one business day.",
+  description: contactDescription,
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    title: "Contact Us | DHETech",
+    description: contactDescription,
+    url: "/contact",
+    siteName: "DHETech Nigeria Limited",
+    locale: "en_NG",
+    type: "website",
+    images: [
+      {
+        url: "/images/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "DHETech Nigeria Limited logo — Building Skills. Engineering Solutions. Creating Opportunities",
+        type: "image/jpeg",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Contact Us | DHETech",
+    description: contactDescription,
+    images: ["/images/og-image.jpg"],
+  },
 };
 
 const socialIcons = {
