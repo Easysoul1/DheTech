@@ -13,8 +13,8 @@ export function Outcomes() {
         <Reveal>
           <div className="relative aspect-[612/548] overflow-hidden rounded-card bg-soft">
             <Image
-              src="/images/outcomes-classroom.png"
-              alt="A mentor guiding two learners at a classroom desk"
+              src="/images/outcomes-classroom.jpg"
+              alt="A mentor guiding learners at a classroom table"
               fill
               sizes="(min-width: 1024px) 612px, 92vw"
               className="object-cover"

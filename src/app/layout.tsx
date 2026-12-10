@@ -40,7 +40,7 @@ export const metadata: Metadata = {
       "Technology training, SIWES industrial training, and digital solutions that bridge education and industry in Nigeria.",
     type: "website",
     siteName: "DHETech Nigeria Limited",
-    images: [{ url: "/images/hero-main.png", width: 1192, height: 1408 }],
+    images: [{ url: "/images/hero-main.jpg", width: 1080, height: 1620 }],
   },
   twitter: {
     card: "summary_large_image",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
       "DHETech Nigeria Limited — Building Skills. Engineering Solutions. Creating Opportunities",
     description:
       "Technology training, SIWES industrial training, and digital solutions that bridge education and industry in Nigeria.",
-    images: ["/images/hero-main.png"],
+    images: ["/images/hero-main.jpg"],
   },
   icons: {
     icon: "/favicon.png",

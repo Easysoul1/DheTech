@@ -38,8 +38,8 @@ export function About() {
           <Reveal delay={0.1} className="relative">
             <div className="relative aspect-[530/490] overflow-hidden rounded-card bg-ink">
               <Image
-                src="/images/about-main.png"
-                alt="A smiling DHETech learner against a deep green background"
+                src="/images/about-main.jpg"
+                alt="A smiling DHETech learner in a studio portrait"
                 fill
                 sizes="(min-width: 1024px) 530px, 92vw"
                 className="object-cover"

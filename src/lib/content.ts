@@ -11,6 +11,8 @@ export type Program = {
   title: string;
   description: string;
   icon: string;
+  image: string;
+  alt: string;
 };
 
 export const programs: Program[] = [
@@ -18,46 +20,64 @@ export const programs: Program[] = [
     title: "Software Engineering",
     description: "Build practical software through hands-on development experience.",
     icon: "code",
+    image: "/images/program-software.jpg",
+    alt: "Black professionals collaborating around a table with laptops, one screen showing code",
   },
   {
     title: "Artificial Intelligence (AI) and Machine Learning",
     description: "Learn intelligent systems and machine-driven problem solving.",
     icon: "brain",
+    image: "/images/program-ai.jpg",
+    alt: "Black professional analysing imaging data and charts across two monitors",
   },
   {
     title: "Cybersecurity and Cryptography",
     description: "Protect systems, networks, and data from digital threats.",
     icon: "shield",
+    image: "/images/program-cybersecurity.jpg",
+    alt: "Black professional wearing a headset working at a multi-monitor operations desk",
   },
   {
     title: "Data Science and Database Management",
     description: "Analyse data and manage databases for smarter decisions.",
     icon: "database",
+    image: "/images/program-data.jpg",
+    alt: "Black woman analysing data charts on a laptop beside a calculator",
   },
   {
     title: "Cloud Computing and DevOps",
     description: "Deploy and manage modern cloud infrastructure and delivery.",
     icon: "cloud",
+    image: "/images/program-cloud.jpg",
+    alt: "Black professional holding a laptop beside a glass-walled server room",
   },
   {
     title: "Computer Networks and Distributed Systems",
     description: "Connect systems and understand distributed computing.",
     icon: "network",
+    image: "/images/program-networks.jpg",
+    alt: "Open server racks with network switches and blue cabling in a data centre",
   },
   {
     title: "Web and Mobile Application Development",
     description: "Design and build websites and mobile applications.",
     icon: "devices",
+    image: "/images/program-web-mobile.jpg",
+    alt: "Hands coding on a laptop while holding a smartphone displaying an app",
   },
   {
     title: "Human-Computer Interaction (HCI) and UI/UX Design",
     description: "Create intuitive digital experiences people love to use.",
     icon: "palette",
+    image: "/images/program-uiux.jpg",
+    alt: "Hand-drawn website wireframe sketch on paper beside a keyboard, pencils and sunglasses",
   },
   {
     title: "Computer Graphics and Game Development",
     description: "Create graphics and interactive game experiences.",
     icon: "gamepad",
+    image: "/images/program-games.jpg",
+    alt: "Black man seen from behind on a sofa holding a game controller in each hand, facing a television",
   },
 ];
 
@@ -70,19 +90,19 @@ export type PortfolioItem = {
 
 export const portfolio: PortfolioItem[] = [
   {
-    image: "/images/work-online.png",
-    alt: "Students applying for DHETech industrial training programmes",
+    image: "/images/work-online.jpg",
+    alt: "A student applying for DHETech industrial training programmes online",
     title: "Apply, Register & Start Training",
     caption: "© 2026 – DHETech",
   },
   {
-    image: "/images/work-corporate.png",
-    alt: "A trainee working on a real-life project with professional guidance",
+    image: "/images/work-corporate.jpg",
+    alt: "A professional working on a real-life project on a laptop",
     title: "Real-Life Projects & Mentorship",
     caption: "© 2026 – DHETech",
   },
   {
-    image: "/images/work-marketing.png",
+    image: "/images/work-marketing.jpg",
     alt: "A student gaining exposure to the technology industry",
     title: "Guidance & Industry Exposure",
     caption: "© 2026 – DHETech",
@@ -157,7 +177,7 @@ export const testimonials: Testimonial[] = [
       "To become a leading technology and innovation company in Nigeria, recognised for developing skilled technology professionals and providing reliable digital solutions that empower individuals, businesses, and organisations.",
     name: "Our Vision",
     role: "DHETech Nigeria Limited",
-    avatar: "/images/avatar-4.png",
+    avatar: "/images/avatar-4.jpg",
     tags: ["Vision", "Innovation"],
   },
   {
@@ -166,7 +186,7 @@ export const testimonials: Testimonial[] = [
       "To make technology education, practical experience, and professional IT solutions accessible to individuals and businesses while creating opportunities for innovation, employment, entrepreneurship, and economic growth.",
     name: "Our Mission",
     role: "DHETech Nigeria Limited",
-    avatar: "/images/avatar-1.png",
+    avatar: "/images/avatar-1.jpg",
     tags: ["Mission", "Opportunity"],
   },
   {
@@ -175,7 +195,7 @@ export const testimonials: Testimonial[] = [
       "To build an ecosystem where students can learn, develop, collaborate, gain industry experience, and potentially become part of the next generation of technology innovators.",
     name: "Our Goal",
     role: "DHETech Nigeria Limited",
-    avatar: "/images/avatar-2.png",
+    avatar: "/images/avatar-2.jpg",
     tags: ["Ecosystem", "Future"],
   },
 ];

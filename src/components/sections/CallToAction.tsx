@@ -10,12 +10,12 @@ export function CallToAction() {
           <div className="grid overflow-hidden rounded-[24px] bg-mist lg:grid-cols-[minmax(0,438px)_minmax(0,1fr)]">
             <div className="relative min-h-[300px] overflow-hidden bg-green sm:min-h-[380px] lg:min-h-[490px]">
               <Image
-                src="/images/cta-student.png"
-                alt="A student holding colorful folders and gesturing toward the sign-up options"
-                width={1002}
-                height={890}
+                src="/images/cta-student.jpg"
+                alt="A smiling student with a backpack holding notebooks outside a campus building"
+                width={1080}
+                height={1620}
                 sizes="(min-width: 1024px) 438px, 100vw"
-                className="absolute inset-x-0 bottom-0 h-[92%] w-full object-contain object-bottom"
+                className="absolute inset-0 h-full w-full object-cover"
               />
             </div>
 

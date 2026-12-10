@@ -71,8 +71,8 @@ export function Hero() {
             <div className="flex flex-col gap-4 sm:gap-5 lg:gap-6">
               <div className="relative aspect-[296/336] overflow-hidden rounded-card bg-soft">
                 <Image
-                  src="/images/hero-main.png"
-                  alt="A smiling learner in a bright red top and dark headscarf"
+                  src="/images/hero-main.jpg"
+                  alt="A smiling learner wearing a dark headwrap and coral beads"
                   fill
                   priority
                   sizes="(min-width: 1024px) 300px, 45vw"
@@ -83,7 +83,7 @@ export function Hero() {
               <div className="flex aspect-[296/176] flex-col justify-between rounded-card bg-green p-4 text-white sm:p-5">
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center">
-                    {["/images/avatar-1.png", "/images/avatar-2.png", "/images/avatar-3.png"].map(
+                    {["/images/avatar-1.jpg", "/images/avatar-2.jpg", "/images/avatar-3.jpg"].map(
                       (avatar, index) => (
                         <span
                           key={avatar}
@@ -125,8 +125,8 @@ export function Hero() {
             <div className="flex flex-col gap-4 sm:gap-5 lg:gap-6">
               <div className="relative aspect-[296/226] overflow-hidden rounded-card bg-ink">
                 <Image
-                  src="/images/hero-classroom.png"
-                  alt="An empty modern classroom with rows of desks"
+                  src="/images/hero-classroom.jpg"
+                  alt="Students learning together at a classroom desk, reading a book"
                   fill
                   priority
                   sizes="(min-width: 1024px) 300px, 45vw"
@@ -140,8 +140,8 @@ export function Hero() {
 
               <div className="relative min-h-[220px] flex-1 overflow-hidden rounded-card bg-soft">
                 <Image
-                  src="/images/hero-portrait.png"
-                  alt="A smiling young man in a green overshirt against a blue background"
+                  src="/images/hero-portrait.jpg"
+                  alt="A young man in a green shirt against a dark studio background"
                   fill
                   priority
                   sizes="(min-width: 1024px) 300px, 45vw"

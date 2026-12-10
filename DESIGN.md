@@ -233,6 +233,12 @@ components. The only sanctioned raw values are the ones already in `globals.css`
 - Programme icons are mapped in `Programs.tsx` (`programIcons` record keyed by
   the `icon` string in `content.ts`). Adding a programme = add a Tabler icon
   there, keep the 62px green circle + white glyph treatment.
+- Programme cards lead with a 170px photo band (`program.image`/`program.alt`
+  in `content.ts`, files in `public/images/program-<slug>.jpg`); the 62px icon
+  circle overlaps the band (`-mt-[31px]`). Photos are pre-cropped to ~2.35:1
+  so subjects survive the band at every width. **Gotcha:** Next's image
+  optimizer caches by path — after replacing an image file in place, clear
+  `.next/cache` or the old render keeps being served locally.
 - Primary buttons carry an arrow-up-right that **rotates 45° on hover**
   (built into `Button` — don't re-implement).
 

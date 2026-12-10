@@ -84,8 +84,8 @@ export default function ContactPage() {
           <Reveal delay={0.1} className="hidden lg:block">
             <div className="relative aspect-[420/300] overflow-hidden rounded-[20px] bg-ink">
               <Image
-                src="/images/hero-classroom.png"
-                alt="A modern DHETech classroom with rows of desks and natural light"
+                src="/images/hero-classroom.jpg"
+                alt="Students learning together at a classroom desk in a DHETech classroom"
                 fill
                 sizes="420px"
                 className="object-cover"
