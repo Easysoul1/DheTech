@@ -8,11 +8,18 @@ import {
   IconBrandYoutube,
   IconClock,
   IconMail,
+  IconMapPin,
   IconMessageCircle,
+  IconPhone,
 } from "@tabler/icons-react";
 import { ContactForm } from "@/components/contact/ContactForm";
 import { Reveal } from "@/components/ui/Reveal";
 import { socialLinks } from "@/lib/content";
+import {
+  SITE_ADDRESS_DISPLAY,
+  SITE_PHONE,
+  SITE_PHONE_DISPLAY,
+} from "@/lib/site";
 
 const contactDescription =
   "Contact DHETech Nigeria Limited about training programmes, SIWES industrial training, business digital solutions, or partnerships. We reply to every message within one business day.";
@@ -61,6 +68,17 @@ const supportPoints = [
     title: "Email us",
     body: "info@dhetech.com.ng",
     href: "mailto:info@dhetech.com.ng",
+  },
+  {
+    icon: IconPhone,
+    title: "Call us",
+    body: SITE_PHONE_DISPLAY,
+    href: `tel:${SITE_PHONE}`,
+  },
+  {
+    icon: IconMapPin,
+    title: "Visit us",
+    body: SITE_ADDRESS_DISPLAY,
   },
   {
     icon: IconClock,

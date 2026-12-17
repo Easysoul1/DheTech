@@ -67,7 +67,7 @@ src/
     manifest.ts / robots.ts / sitemap.ts      PWA manifest + crawler files (§12)
   lib/
     content.ts          SINGLE SOURCE OF TRUTH for all site copy/data (§10)
-    site.ts             SITE_URL / SITE_NAME / SITE_DESCRIPTION constants (§12)
+    site.ts             SITE_URL / name / description / address / phone (§12)
   components/
     layout/             Header.tsx, Footer.tsx
     sections/           One component per Home section + accordion/carousel helpers
@@ -401,9 +401,11 @@ Rules:
 - `src/app/manifest.ts` (192/512 icons), `robots.ts`, and `sitemap.ts`
   (prerendered via `use cache`) serve `/manifest.webmanifest`, `/robots.txt`,
   `/sitemap.xml`. Site name/URL/description constants live in `src/lib/site.ts`.
-  `layout.tsx` emits Organization + WebSite JSON-LD (logo
-  `/favicon.png`, email `info@dhetech.com.ng`; `sameAs` omitted until real
-  social profile URLs replace the placeholders in `content.ts`).
+  `layout.tsx` emits Organization/LocalBusiness + WebSite JSON-LD (logo
+  `/favicon.png`, email, Ibadan `PostalAddress` + telephone from
+  `lib/site.ts`; `sameAs` omitted until real social profile URLs replace
+  the placeholders in `content.ts`). The same NAP renders in the footer
+  `<address>` and the contact rail (“Call us” / “Visit us”).
 - Per-route pages export their own `metadata` (see `contact/page.tsx`) and rely
   on the template — page titles are short (`Contact | DHETech` via template).
 - Keep the shortened default title from §3 (full tagline lives in the H1).

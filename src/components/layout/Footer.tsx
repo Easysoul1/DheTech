@@ -8,6 +8,7 @@ import {
   IconBrandYoutube,
 } from "@tabler/icons-react";
 import { footerColumns, socialLinks } from "@/lib/content";
+import { SITE_ADDRESS, SITE_PHONE, SITE_PHONE_DISPLAY } from "@/lib/site";
 
 const socialIcons = {
   facebook: IconBrandFacebook,
@@ -38,6 +39,22 @@ export function Footer() {
             <p className="mt-6 max-w-[400px] text-[clamp(1.75rem,3vw,2.5rem)] font-medium leading-[1.15] tracking-[-0.025em] text-white">
               Building Skills. Engineering Solutions. Creating Opportunities
             </p>
+            <address className="mt-6 space-y-1 text-[15px] not-italic leading-[1.6] text-white/75">
+              <p>
+                {SITE_ADDRESS.streetAddress}
+                <br />
+                {SITE_ADDRESS.addressLocality}, {SITE_ADDRESS.addressRegion}
+              </p>
+              <p>
+                <a
+                  href={`tel:${SITE_PHONE}`}
+                  aria-label={`Call DHETech on ${SITE_PHONE_DISPLAY}`}
+                  className="underline-offset-4 transition-colors hover:text-white hover:underline"
+                >
+                  {SITE_PHONE_DISPLAY}
+                </a>
+              </p>
+            </address>
           </div>
 
           <nav

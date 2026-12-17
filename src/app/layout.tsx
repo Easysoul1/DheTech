@@ -2,7 +2,14 @@ import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_OG_ALT, SITE_URL } from "@/lib/site";
+import {
+  SITE_ADDRESS,
+  SITE_DESCRIPTION,
+  SITE_NAME,
+  SITE_OG_ALT,
+  SITE_PHONE,
+  SITE_URL,
+} from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -95,13 +102,18 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "Organization",
+      "@type": ["Organization", "LocalBusiness"],
       "@id": organizationId,
       name: SITE_NAME,
       alternateName: "Digital Hosting Engineering (DHETech Nigeria Limited)",
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/favicon.png`,
       email: "info@dhetech.com.ng",
+      telephone: SITE_PHONE,
+      address: {
+        "@type": "PostalAddress",
+        ...SITE_ADDRESS,
+      },
       description: SITE_DESCRIPTION,
     },
     {
