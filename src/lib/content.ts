@@ -344,6 +344,9 @@ export type BlogPost = {
   tags: string[];
   readingTime: string;
   coverImage: string;
+  coverImageAlt: string;
+  coverImageWidth: number;
+  coverImageHeight: number;
   featured: boolean;
   body: BlogPostBody[];
 };
@@ -358,7 +361,11 @@ export const blogPosts: BlogPost[] = [
     category: "Web Development",
     tags: ["web development", "Ibadan", "UI", "training"],
     readingTime: "5 min read",
-    coverImage: "/images/og-image.jpg",
+    coverImage: "/images/hero-classroom.jpg",
+    coverImageAlt:
+      "A mentor guiding a learner through code on a laptop in a training room",
+    coverImageWidth: 1080,
+    coverImageHeight: 720,
     featured: true,
     body: [
       {
@@ -402,7 +409,11 @@ export const blogPosts: BlogPost[] = [
     category: "Web Development",
     tags: ["web development", "Ibadan", "training"],
     readingTime: "6 min read",
-    coverImage: "/images/og-image.jpg",
+    coverImage: "/images/program-web-mobile.jpg",
+    coverImageAlt:
+      "Hands coding on a laptop with a smartphone showing an app beside it",
+    coverImageWidth: 960,
+    coverImageHeight: 408,
     featured: true,
     body: [
       {
@@ -451,7 +462,10 @@ export const blogPosts: BlogPost[] = [
     category: "Industrial Training",
     tags: ["SIWES", "industrial training", "Ibadan", "IT"],
     readingTime: "5 min read",
-    coverImage: "/images/og-image.jpg",
+    coverImage: "/images/work-corporate.jpg",
+    coverImageAlt: "A professional working on a laptop in an office",
+    coverImageWidth: 1080,
+    coverImageHeight: 608,
     featured: false,
     body: [
       {
@@ -500,7 +514,10 @@ export const blogPosts: BlogPost[] = [
     category: "Career",
     tags: ["tech skills", "Ibadan", "career", "Nigeria"],
     readingTime: "7 min read",
-    coverImage: "/images/og-image.jpg",
+    coverImage: "/images/work-marketing.jpg",
+    coverImageAlt: "A smiling student with a laptop on a campus bench",
+    coverImageWidth: 1080,
+    coverImageHeight: 810,
     featured: false,
     body: [
       {
