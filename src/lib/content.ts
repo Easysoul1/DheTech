@@ -5,6 +5,7 @@ export const navLinks: NavLink[] = [
   { label: "Programmes", href: "/#program-section" },
   { label: "Divisions", href: "/#pricing-section" },
   { label: "About Us", href: "/#about" },
+  { label: "Blog", href: "/blog" },
 ];
 
 export type Program = {
@@ -302,6 +303,7 @@ export const footerColumns: { title: string; links: NavLink[] }[] = [
       { label: "Contact", href: "/contact" },
       { label: "Help Center", href: "/contact" },
       { label: "Support", href: "/contact" },
+      { label: "Blog", href: "/blog" },
     ],
   },
 ];
@@ -326,3 +328,216 @@ export const contactTopics = [
   "Business digital solutions",
   "Partnership & consultancy",
 ] as const;
+
+export type BlogPostBody = {
+  type: "heading" | "paragraph" | "cta";
+  text: string;
+  level?: 2 | 3;
+};
+
+export type BlogPost = {
+  title: string;
+  description: string;
+  slug: string;
+  date: string;
+  category: string;
+  tags: string[];
+  readingTime: string;
+  coverImage: string;
+  featured: boolean;
+  body: BlogPostBody[];
+};
+
+export const blogPosts: BlogPost[] = [
+  {
+    title: "Best Place to Learn Web Development Around UI Ibadan",
+    description:
+      "Looking for the best place to learn web development around UI Ibadan? DHETech Nigeria Limited offers hands-on web development training near the University of Ibadan, with mentorship, real projects, and practical skills for students and graduates.",
+    slug: "best-place-to-learn-web-development-around-ui",
+    date: "2026-12-18",
+    category: "Web Development",
+    tags: ["web development", "Ibadan", "UI", "training"],
+    readingTime: "5 min read",
+    coverImage: "/images/og-image.jpg",
+    featured: true,
+    body: [
+      {
+        type: "heading",
+        level: 2,
+        text: "Why location matters when you learn web development",
+      },
+      {
+        type: "paragraph",
+        text:
+          "If you are searching for the best place to learn web development around UI Ibadan, you are likely balancing studies, work, or family with the need for practical digital skills. A training centre close to the University of Ibadan in Agbowo UI means you can attend classes without long commutes, fit training around your schedule, and still get hands-on instruction.",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Web development is not something you learn by watching videos alone. You need a structured programme, mentorship, real-life projects, and feedback on your code. That is what separates a training centre from a tutorial.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "What to look for in a web development programme",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Look for a curriculum that covers both frontend and backend development, practical projects you can show employers, and instructors who have actually built for clients. At DHETech Nigeria Limited, our Software Engineering and Web and Mobile Application Development programmes are built around hands-on experience, industry-relevant skills, and professional development.",
+      },
+      {
+        type: "cta",
+        text:
+          "Ready to start? Visit us at No 16, Adegbite Street, off Ayotoz Hotel Street, Agbowo UI, Ibadan, or contact us to ask about our web development training programmes.",
+      },
+    ],
+  },
+  {
+    title: "Web Development Training in Ibadan: What to Expect and Where to Start",
+    description:
+      "Considering web development training in Ibadan? Learn what to expect from a practical programme, who it is for, and how to get started with DHETech Nigeria Limited in Agbowo UI.",
+    slug: "web-development-training-ibadan",
+    date: "2026-12-17",
+    category: "Web Development",
+    tags: ["web development", "Ibadan", "training"],
+    readingTime: "6 min read",
+    coverImage: "/images/og-image.jpg",
+    featured: true,
+    body: [
+      {
+        type: "heading",
+        level: 2,
+        text: "What web development training covers",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Web development training teaches you how to design and build websites and web applications. That includes frontend development — what users see and interact with — and backend development — the servers, databases, and logic that make a site work. A good programme also teaches version control, deployment, and how to work on real projects.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Who web development training is for",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Students and recent graduates who want a career in technology, business owners who want to understand how their websites are built, and anyone switching into tech can all benefit. You do not need a computer science degree to start; you need commitment and a programme that emphasizes practice.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to get started in Ibadan",
+      },
+      {
+        type: "paragraph",
+        text:
+          "DHETech Nigeria Limited is based in Agbowo UI, Ibadan, close to the University of Ibadan. Our web development training combines structured lessons with mentorship and practical projects. Whether you want to build for yourself or start a career, we can help you take the first step.",
+      },
+      {
+        type: "cta",
+        text:
+          "Explore our Software Engineering and Web and Mobile Application Development programmes, or send us a message to ask about upcoming intakes.",
+      },
+    ],
+  },
+  {
+    title: "SIWES Industrial Training in Ibadan: Placement, Mentorship, and Real Projects",
+    description:
+      "SIWES industrial training in Ibadan helps students build practical skills before graduation. DHETech Nigeria Limited offers structured IT training, real-life projects, and professional mentorship in Agbowo UI.",
+    slug: "siwes-industrial-training-ibadan",
+    date: "2026-12-16",
+    category: "Industrial Training",
+    tags: ["SIWES", "industrial training", "Ibadan", "IT"],
+    readingTime: "5 min read",
+    coverImage: "/images/og-image.jpg",
+    featured: false,
+    body: [
+      {
+        type: "heading",
+        level: 2,
+        text: "What SIWES industrial training is",
+      },
+      {
+        type: "paragraph",
+        text:
+          "SIWES — the Students Industrial Work Experience Scheme — is structured industrial training that helps students develop practical skills before graduation. Instead of only theory, students work on real-life projects, receive professional guidance, and gain exposure to the technology industry.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Why SIWES placement matters",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Many technology programmes require industrial training for graduation. A good SIWES placement bridges the gap between classroom learning and workplace expectations. It gives you something to show employers and confidence that you can apply what you have learned.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "SIWES industrial training in Ibadan at DHETech",
+      },
+      {
+        type: "paragraph",
+        text:
+          "DHETech Nigeria Limited offers SIWES and IT placements in Agbowo UI, Ibadan. Students receive structured IT training, mentorship, real-life projects, and industry exposure — the same elements listed in our Industrial Training programme. If you are a student looking for an industrial training placement near the University of Ibadan, we are here to help.",
+      },
+      {
+        type: "cta",
+        text:
+          "Ask us about SIWES placement and industrial training intakes by visiting our centre or contacting us directly.",
+      },
+    ],
+  },
+  {
+    title: "Tech Skills to Learn in Ibadan, Nigeria in 2026",
+    description:
+      "From web development to UI/UX design, cybersecurity, and cloud computing — here are the tech skills to learn in Ibadan, Nigeria in 2026, and where to start.",
+    slug: "tech-skills-to-learn-in-ibadan-nigeria",
+    date: "2026-12-15",
+    category: "Career",
+    tags: ["tech skills", "Ibadan", "career", "Nigeria"],
+    readingTime: "7 min read",
+    coverImage: "/images/og-image.jpg",
+    featured: false,
+    body: [
+      {
+        type: "heading",
+        level: 2,
+        text: "Tech skills worth learning in 2026",
+      },
+      {
+        type: "paragraph",
+        text:
+          "Technology changes fast, but some skills remain in demand across industries: web development, UI/UX design, data analysis, cybersecurity, cloud computing, and mobile application development. Choosing where to start depends on your goal — building websites, designing interfaces, protecting systems, or managing data.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "How to choose your first tech skill",
+      },
+      {
+        type: "paragraph",
+        text:
+          "If you enjoy building things and seeing immediate results, web development is a strong starting point. If you prefer visual design and user experience, consider UI/UX. If you are interested in systems and security, cybersecurity and cloud computing are worth exploring. The key is to start with one skill and build depth before moving to the next.",
+      },
+      {
+        type: "heading",
+        level: 2,
+        text: "Where to learn tech skills in Ibadan",
+      },
+      {
+        type: "paragraph",
+        text:
+          "You do not need to leave Ibadan to learn practical technology skills. DHETech Nigeria Limited in Agbowo UI offers training across web development, software engineering, AI and machine learning, cybersecurity, data science, cloud computing, computer networks, UI/UX design, and computer graphics — nine technology fields in one location.",
+      },
+      {
+        type: "cta",
+        text:
+          "See our full list of programmes, or contact us to discuss which tech skill fits your goal.",
+      },
+    ],
+  },
+];
