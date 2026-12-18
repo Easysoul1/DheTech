@@ -39,7 +39,7 @@ export function About() {
             <div className="relative aspect-[530/490] overflow-hidden rounded-card bg-ink">
               <Image
                 src="/images/about-main.jpg"
-                alt="A smiling DHETech learner in a studio portrait"
+                alt="A DHETech learner working on a laptop at a desk"
                 fill
                 sizes="(min-width: 1024px) 530px, 92vw"
                 className="object-cover"

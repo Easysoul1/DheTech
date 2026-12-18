@@ -72,11 +72,11 @@ export function Hero() {
               <div className="relative aspect-[296/336] overflow-hidden rounded-card bg-soft">
                 <Image
                   src="/images/hero-main.jpg"
-                  alt="A smiling learner wearing a dark headwrap and coral beads"
+                  alt="A Nigerian student working on a laptop outdoors"
                   fill
                   priority
                   sizes="(min-width: 1024px) 300px, 45vw"
-                  className="object-cover"
+                  className="object-cover object-top"
                 />
               </div>
 
@@ -126,7 +126,7 @@ export function Hero() {
               <div className="relative aspect-[296/226] overflow-hidden rounded-card bg-ink">
                 <Image
                   src="/images/hero-classroom.jpg"
-                  alt="Students learning together at a classroom desk, reading a book"
+                  alt="A mentor guiding a learner through code on a laptop in a training room"
                   fill
                   priority
                   sizes="(min-width: 1024px) 300px, 45vw"
@@ -141,7 +141,7 @@ export function Hero() {
               <div className="relative min-h-[220px] flex-1 overflow-hidden rounded-card bg-soft">
                 <Image
                   src="/images/hero-portrait.jpg"
-                  alt="A young man in a green shirt against a dark studio background"
+                  alt="A young man learning on a laptop at a table by a window"
                   fill
                   priority
                   sizes="(min-width: 1024px) 300px, 45vw"

@@ -11,7 +11,7 @@ export function CallToAction() {
             <div className="relative min-h-[300px] overflow-hidden bg-green sm:min-h-[380px] lg:min-h-[490px]">
               <Image
                 src="/images/cta-student.jpg"
-                alt="A smiling student with a backpack holding notebooks outside a campus building"
+                alt="A smiling Nigerian learner holding a laptop"
                 width={1080}
                 height={1620}
                 sizes="(min-width: 1024px) 438px, 100vw"

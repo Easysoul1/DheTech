@@ -131,7 +131,7 @@ export default function ContactPage() {
             <div className="relative aspect-[420/300] overflow-hidden rounded-[20px] bg-ink">
               <Image
                 src="/images/hero-classroom.jpg"
-                alt="Students learning together at a classroom desk in a DHETech classroom"
+                alt="A mentor guiding a learner through code on a laptop in a DHETech training room"
                 fill
                 sizes="420px"
                 className="object-cover"

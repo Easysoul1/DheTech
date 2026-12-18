@@ -14,7 +14,7 @@ export function Outcomes() {
           <div className="relative aspect-[612/548] overflow-hidden rounded-card bg-soft">
             <Image
               src="/images/outcomes-classroom.jpg"
-              alt="A mentor guiding learners at a classroom table"
+              alt="A learner writing code on a laptop during a training session"
               fill
               sizes="(min-width: 1024px) 612px, 92vw"
               className="object-cover"

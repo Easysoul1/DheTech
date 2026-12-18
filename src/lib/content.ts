@@ -92,7 +92,7 @@ export type PortfolioItem = {
 export const portfolio: PortfolioItem[] = [
   {
     image: "/images/work-online.jpg",
-    alt: "A student applying for DHETech industrial training programmes online",
+    alt: "A team collaborating around a laptop on a project",
     title: "Apply, Register & Start Training",
     caption: "© 2026 – DHETech",
   },
