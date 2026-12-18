@@ -10,6 +10,7 @@ import {
   IconShieldLock,
   type TablerIcon,
 } from "@tabler/icons-react";
+import Link from "next/link";
 import Image from "next/image";
 import { Reveal } from "@/components/ui/Reveal";
 import { programs } from "@/lib/content";
@@ -45,6 +46,18 @@ export function Programs() {
               Structured programmes with hands-on experience, industry-relevant
               skills, practical projects, mentorship, and professional
               development — choose your technology field.
+            </p>
+          </Reveal>
+          <Reveal delay={0.16}>
+            <p className="text-[17px] leading-[1.65] text-body">
+              Want to know what to expect before you apply?{" "}
+              <Link
+                href="/blog/web-development-training-ibadan"
+                className="font-medium text-green underline-offset-4 hover:underline"
+              >
+                See what web development training covers
+              </Link>
+              .
             </p>
           </Reveal>
         </div>
